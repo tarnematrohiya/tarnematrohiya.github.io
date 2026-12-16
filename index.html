@@ -7,7 +7,7 @@
 <meta name="description" content="برنامج لعرض الترانيم الروحية والكتاب المقدس (فان دايك المشكول) على البروجكتور في الكنيسة — Windows">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ترنيمات روحية — للكنيسة">
-<meta property="og:description" content="برنامج لعرض الترانيم الروحية والكتاب المقدس على البروجكتور. بالرقم، بالكلمة، بالاختصار — ومن غير إنترنت.">
+<meta property="og:description" content="كتاب ترنيمات روحية والكتاب المقدس بالتشكيل، على البروجكتور.">
 <meta property="og:image" content="https://tarnematrohiya.github.io/preview.png?v=2">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
 <meta property="og:url" content="https://tarnematrohiya.github.io/">
@@ -16,88 +16,72 @@
 <link rel="icon" href="icon.png">
 <style>
 @font-face{font-family:C;src:url(fonts/Cairo.ttf);font-weight:200 1000;font-display:swap}
-:root{--bg:#111215;--bg2:#16171a;--panel:#1f2125;--card:#26292e;--line:#30343a;--txt:#f1f1f2;--mut:#9ea3aa;--acc:#3b82f6;--live:#e5484d;--ok:#30a46c;--gold:#e9c46a}
+:root{--bg:#fbfbfd;--alt:#f5f5f7;--txt:#1d1d1f;--mut:#6e6e73;--line:#d2d2d7;--acc:#0071e3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--txt);font-family:C,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
-a{color:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 20px}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:C,"Segoe UI",Tahoma,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+.w{max-width:980px;margin:0 auto;padding:0 22px}
 bdi{unicode-bidi:isolate}
-kbd{font-family:C;font-size:.85em;background:var(--card);border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;padding:0 8px;white-space:nowrap}
+kbd{font-family:C;font-size:.86em;font-weight:700;background:#fff;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap;color:var(--txt)}
 
-/* top */
-nav{position:sticky;top:0;z-index:20;background:rgba(17,18,21,.85);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff0d}
-nav .w{display:flex;align-items:center;gap:14px;height:62px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
-.brand img{width:34px;height:34px;border-radius:9px}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid #0000000f}
+nav .w{display:flex;align-items:center;gap:26px;height:52px;font-size:14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;color:var(--txt)}
+.brand:hover{text-decoration:none}
+.brand img{width:24px;height:24px;border-radius:6px}
 nav .sp{flex:1}
-nav a.l{color:var(--mut);text-decoration:none;font-weight:700;font-size:15px}
-nav a.l:hover{color:var(--txt)}
-.btn{display:inline-flex;align-items:center;gap:10px;border-radius:14px;padding:12px 24px;font-weight:800;text-decoration:none;font-size:17px;border:1px solid transparent;cursor:pointer;font-family:C}
-.btn.p{background:var(--acc);color:#fff;box-shadow:0 10px 30px #3b82f655}
-.btn.p:hover{background:#2563eb}
-.btn.s{background:var(--panel);border-color:var(--line);color:var(--txt);font-size:15px;padding:10px 18px}
-.btn.sm{padding:8px 16px;font-size:15px}
-nav .btn{padding:8px 18px;font-size:15px}
-.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+nav a.l{color:var(--txt);opacity:.8}
+nav a.l:hover{opacity:1;text-decoration:none}
 
-/* hero */
-.hero{position:relative;padding:40px 0 10px;text-align:center;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-200px -20% auto;height:640px;background:radial-gradient(closest-side,#3b82f633,transparent 70%);pointer-events:none}
-.hero .logo{width:64px;height:64px;border-radius:17px;box-shadow:0 18px 50px #0008}
-.hero h1{font-size:42px;line-height:1.2;margin:12px 0 4px;font-weight:900;letter-spacing:-.5px}
-.hero .sub{font-size:18px;color:#c9ced5;max-width:640px;margin:0 auto}
-.hero .sub b{color:#fff}
-.cta{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:20px}
-.cta .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;border-radius:980px;padding:11px 26px;font-weight:700;font-size:17px;font-family:C;cursor:pointer;border:0;background:var(--acc);color:#fff}
+.btn:hover{background:#0077ed;text-decoration:none}
+.btn.sm{padding:5px 15px;font-size:14px}
+.btn.g{background:#e8e8ed;color:var(--txt)}
+
+.hero{text-align:center;padding:76px 0 0}
+.hero .logo{width:76px;height:76px;border-radius:18px}
+.hero h1{font-size:56px;line-height:1.15;margin:18px 0 10px;font-weight:800;letter-spacing:-.5px}
+.hero .sub{font-size:24px;line-height:1.5;color:var(--txt);max-width:680px;margin:0 auto;font-weight:500}
+.cta{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:30px}
+.cta .more{font-size:15px}
 .ver{font-size:14px;color:var(--mut)}
-.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px auto 0;max-width:820px}
-.pills span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;color:#d4d8de}
-.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px auto 0;max-width:820px}
-.pills span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:700;color:#d4d8de}
+.note{max-width:640px;margin:22px auto 0;background:#fff8e1;border:1px solid #f0d78c;border-radius:14px;color:#5c4813;font-size:16px;font-weight:600;padding:12px 20px;line-height:1.7}
+.note a{font-weight:700}
 
-/* demo */
-.demo{margin:28px auto 0;max-width:920px}
-.frame{border-radius:18px;border:1px solid #ffffff14;background:#0b0c0e;padding:10px;box-shadow:0 40px 90px #000c,0 0 0 1px #000}
-.dots{display:flex;gap:6px;padding:2px 6px 10px}.dots i{width:11px;height:11px;border-radius:50%;background:#3a3d43}
-.dots i:nth-child(1){background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
-#wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:var(--bg2)}
+.demo{margin:56px auto 0;max-width:980px}
+#wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#16171a;box-shadow:0 30px 80px #0000002e,0 0 0 1px #0000000d}
 #wrap video{display:block;width:100%;height:100%}
-.cap{min-height:54px;margin-top:12px;font-size:17px;font-weight:700;color:#dfe3e8}
-.cap small{display:block;color:var(--mut);font-size:14px;font-weight:600}
+.cap{min-height:58px;margin-top:16px;font-size:19px;font-weight:700;text-align:center}
+.cap small{display:block;color:var(--mut);font-size:15px;font-weight:500}
 
-/* sections */
-section{padding:56px 0 0}
-h2{font-size:28px;line-height:1.3;margin:0 0 22px;text-align:center;font-weight:900}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.f{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.f .hd{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.f .fi{width:32px;height:32px;flex:none;border-radius:9px;background:#3b82f61f;color:#7fb0ff;display:flex;align-items:center;justify-content:center}.f .fi .ic{width:17px;height:17px}
-.f h3{margin:0;font-size:16.5px}.f p{margin:0;color:#b5bac1;font-size:14.5px;line-height:1.75}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.shot{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.shot img{display:block;width:100%;height:auto}
-.shot figcaption{padding:8px 14px;font-weight:700;color:#cfd3d9;font-size:14px}
-.inst{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:s}
-.inst div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#cfd3d9}
-.inst div::before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px}
-.inst b{color:#fff;display:block}
-.warn{margin-top:12px;background:#2a2315;border:1px solid #5c4a1e;border-radius:12px;padding:10px 16px;color:#f1e3c0;font-size:14px}
-.warn b{color:#ffd88a}
-.final{text-align:center;padding:50px 0 44px}
-footer{border-top:1px solid var(--line);padding:18px 0;color:var(--mut);font-size:13px;text-align:center}
+section{padding:96px 0 0}
+.alt{background:var(--alt);padding:96px 0;margin-top:96px}
+h2{font-size:40px;line-height:1.2;margin:0 0 12px;font-weight:800;text-align:center;letter-spacing:-.3px}
+.lead{font-size:20px;color:var(--mut);text-align:center;max-width:640px;margin:0 auto 48px}
+.rows{max-width:760px;margin:0 auto}
+.row1{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.row1:first-child{border-top:0}
+.row1 h3{margin:0;font-size:21px;font-weight:700;line-height:1.5}
+.row1 p{margin:0;font-size:17px;color:#424245}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 14px 40px #00000024,0 0 0 1px #0000000d}
+.shot figcaption{padding:12px 4px 0;font-weight:600;color:var(--mut);font-size:15px;text-align:center}
 
-
-/* top notice + install guide with pictures */
-.note{max-width:760px;margin:22px auto 0;background:#2a2315;border:1.5px solid #8a6d26;border-radius:16px;color:#f6e9c8;font-size:17.5px;font-weight:600;text-align:center;padding:14px 22px;line-height:1.7;box-shadow:0 10px 30px #0006}
-.note b{color:#ffd88a;font-size:19px}.note a{color:#ffd88a;font-weight:800}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-.gs{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-.gs h3{margin:0 0 4px;font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.gs h3 .tag{white-space:nowrap;font-size:12px;background:#3b82f62b;color:#8fb8ff;border-radius:999px;padding:1px 10px}
-.gs p{margin:0 0 12px;color:#b5bac1;font-size:14.5px}
-.gs ol{margin:0 0 12px;padding-right:20px;color:#cfd3d9;font-size:14.5px}
-.pic{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;border-radius:10px;overflow:hidden;font-size:12.5px;line-height:1.45;box-shadow:0 10px 30px #0008}
+.inst{max-width:760px;margin:0 auto;counter-reset:s}
+.inst div{display:flex;gap:18px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--line);font-size:17px;color:#424245}
+.inst div:first-child{border-top:0}
+.inst div::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--txt);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;margin-top:2px}
+.inst b{color:var(--txt);display:block;font-size:19px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.gs{background:#fff;border-radius:18px;padding:24px 26px;box-shadow:0 2px 12px #00000010}
+.gs h3{margin:0 0 4px;font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gs h3 .tag{white-space:nowrap;font-size:12px;font-weight:600;background:#e8e8ed;color:var(--mut);border-radius:980px;padding:1px 10px}
+.gs p{margin:0 0 12px;color:var(--mut);font-size:15.5px}
+.gs ol{margin:0 0 16px;padding-right:20px;color:#424245;font-size:15.5px}
+.pic{direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,sans-serif;border-radius:10px;overflow:hidden;font-size:12.5px;line-height:1.45;box-shadow:0 8px 24px #0000002a}
 .pic .hl{outline:2.5px solid #ffcc00;outline-offset:2px;border-radius:3px;position:relative}
 .pic .hl::after{content:attr(data-n);position:absolute;top:-11px;right:-11px;width:20px;height:20px;border-radius:50%;background:#ffcc00;color:#000;font:900 12px C,sans-serif;display:flex;align-items:center;justify-content:center}
 .ss{background:#0063b1;color:#fff;padding:16px 18px}
@@ -110,99 +94,84 @@ footer{border-top:1px solid var(--line);padding:18px 0;color:var(--mut);font-siz
 .ws{background:#202020;color:#fff;padding:14px 18px}
 .ws .path{color:#bbb;font-size:12px;margin-bottom:10px}
 .ws .r{display:flex;align-items:center;gap:8px;margin:7px 0}.ws .r i{width:14px;height:14px;border-radius:50%;border:2px solid #aaa;display:inline-block}.ws .r i.on{border:4px solid #4cc2ff}
-@media (max-width:860px){.g{grid-template-columns:1fr}}
 
-/* download form */
-#reg{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.final{text-align:center;padding:96px 0}
+.final h2{margin-bottom:24px}
+footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mut);font-size:13px;text-align:center;background:var(--alt)}
+
+#reg{position:fixed;inset:0;background:#0006;backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 #reg.open{display:flex}
-#reg form{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;width:100%;max-width:420px;text-align:right}
-#reg h3{margin:0 0 8px;font-size:22px}#reg p{margin:0 0 14px;color:var(--mut)}
-#reg label{display:block;font-weight:700;margin:10px 0 4px}
-#reg input{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 14px;color:var(--txt);font-family:C;font-size:16px;outline:none}
-#reg input:focus{border-color:var(--acc)}
-#reg .e{color:#ff8a8a;min-height:22px;font-size:14px}
+#reg form{background:#fff;border-radius:20px;padding:28px;width:100%;max-width:420px;text-align:right;box-shadow:0 30px 80px #0004}
+#reg h3{margin:0 0 8px;font-size:22px}
+#reg label{display:block;font-weight:700;margin:12px 0 4px}
+#reg input{width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;color:var(--txt);font-family:C;font-size:16px;outline:none}
+#reg input:focus{border-color:var(--acc);box-shadow:0 0 0 3px #0071e333}
+#reg .e{color:#d70015;min-height:22px;font-size:14px}
 #reg .r{display:flex;gap:8px;margin-top:6px}
 #reg .pv{font-size:12.5px;color:var(--mut);margin-top:10px}
 
-@media (max-width:860px){
-  .hero h1{font-size:34px}.hero .sub{font-size:16px}
-  .how,.inst,.shots{grid-template-columns:1fr}
-  nav a.l{display:none} h2{font-size:24px}
+@media (max-width:820px){
+  .hero{padding-top:52px}.hero h1{font-size:40px}.hero .sub{font-size:19px}
+  h2{font-size:30px}.lead{font-size:17px}
+  .row1{grid-template-columns:1fr;gap:6px}
+  .shots,.g{grid-template-columns:1fr}
+  nav a.l{display:none}
 }
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><defs>
- <symbol id="idl" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
- <symbol id="win" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12.5 4.2 21 3v8.5h-8.5zM3 12.5h7.5v7L3 18.5zM12.5 12.5H21V21l-8.5-1.2z" fill="currentColor" stroke="none"/></symbol>
- <symbol id="k" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
- <symbol id="s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
- <symbol id="b" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
- <symbol id="m" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
- <symbol id="w" viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.9a10 10 0 0 1 14 0"/><path d="M8.5 16.4a5 5 0 0 1 7 0"/><path d="M12 20h.01"/><path d="m2 2 20 20"/></symbol>
- <symbol id="t" viewBox="0 0 24 24"><path d="M4 7V4h16v3"/><path d="M9 20h6M12 4v16"/></symbol>
- <symbol id="c" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
- <symbol id="r" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
- <symbol id="h" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
- <symbol id="e" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><path d="m3 3 18 18"/></symbol>
-</defs></svg>
-
 <nav><div class="w">
   <a class="brand" href="#"><img src="icon.png" alt=""><span>ترنيمات روحية</span></a>
   <span class="sp"></span>
-  <a class="l" href="#how">إزاي بيشتغل</a>
-  <a class="l" href="#screens">الشاشات</a>
+  <a class="l" href="#how">الاستخدام</a>
   <a class="l" href="#install">التسطيب</a>
-  <a class="btn p dlbtn" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest"><svg class="ic"><use href="#idl"/></svg>تحميل</a>
+  <a class="btn sm dlbtn" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest">تحميل</a>
 </div></nav>
 
 <header class="hero"><div class="w">
   <img class="logo" src="icon.png" alt="ترنيمات روحية">
   <h1>ترنيمات روحية</h1>
-  <p class="sub">اعرض <b>الترانيم الروحية</b> و<b>الكتاب المقدس</b> على البروجكتور في ثواني — بالرقم، بأي كلمة، أو باختصار الشاهد.</p>
+  <p class="sub">كتاب ترنيمات روحية والكتاب المقدس بالتشكيل، على البروجكتور.</p>
   <div class="cta">
-    <a class="btn p dlbtn" id="dl" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest"><svg class="ic"><use href="#win"/></svg>تحميل لـ <bdi>Windows 10 / 11</bdi></a>
-    <a class="btn s sm dlbtn" id="dl7" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest">نسخة <bdi>Windows 7 / 8</bdi></a>
-    <span class="ver" id="ver">بيشتغل من غير إنترنت · بيتحدّث لوحده</span>
+    <a class="btn dlbtn" id="dl" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest">تحميل لـ <bdi>Windows 10 / 11</bdi></a>
+    <a class="more dlbtn" id="dl7" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest">نسخة <bdi>Windows 7 / 8</bdi></a>
+    <span class="ver" id="ver"></span>
   </div>
-
-  <div class="note"><b>⚠ تنبيه:</b> Windows ممكن يقولك إن البرنامج "مش آمن" — ده طبيعي مع أي برنامج جديد، والبرنامج سليم.<br><a href="#install">شوف إزاي تسطّبه خطوة بخطوة ↓</a></div>
-  <div class="pills"><span>من كتاب ترنيمات روحية</span><span>الكتاب المقدس بالتشكيل</span><span>بحث حتى لو فيه غلطة</span><span>من غير إنترنت</span></div>
+  <div class="note">Windows ممكن يقولك إن البرنامج "مش آمن" أول مرة — ده طبيعي مع أي برنامج جديد. <a href="#install">إزاي تسطّبه</a></div>
 
   <div class="demo">
-    <div class="frame"><div class="dots"><i></i><i></i><i></i></div>
-      <div id="wrap"><video id="vid" src="img/demo.mp4?v=3" poster="img/demo-poster.webp?v=3" autoplay muted loop playsinline preload="auto"></video></div>
-    </div>
+    <div id="wrap"><video id="vid" src="img/demo.mp4?v=3" poster="img/demo-poster.webp?v=3" autoplay muted loop playsinline preload="auto"></video></div>
     <div class="cap" id="cap"></div>
   </div>
 </div></header>
 
 <section id="how"><div class="w">
-  <h2>إزاي بيشتغل</h2>
-  <div class="how">
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#k"/></svg></div><h3>ترنيمة بالرقم</h3></div><p><kbd>182</kbd> <kbd>Enter</kbd> — وبعدها <kbd>2</kbd> <kbd>Enter</kbd> للعدد التاني، أو مرة واحدة <kbd><bdi dir="ltr">182 2</bdi></kbd>. ترنيمة جديدة؟ اكتب رقمها على طول، ولو رقمها صغير دوس <kbd>Esc</kbd> الأول.</p></div>
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#s"/></svg></div><h3>بأي كلمة</h3></div><p>اكتب أي حتة من الترنيمة حتى لو فيها غلطة، وانزل بالأسهم و<kbd>Enter</kbd>.</p></div>
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#b"/></svg></div><h3>الكتاب المقدس</h3></div><p>فان دايك مشكول. <kbd><bdi>يو ٣ ١٦</bdi></kbd> <kbd>Enter</kbd>، وبعدها رقم الآية بس.</p></div>
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#m"/></svg></div><h3>الشاشة الآن والتالي</h3></div><p>بتشوف المعروض واللي بعده، وبتقلّب بالأسهم <span style="white-space:nowrap"><kbd>←</kbd> <kbd>→</kbd></span></p></div>
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#e"/></svg></div><h3>إخفاء الشاشة</h3></div><p>حرف <kbd>B</kbd> بالإنجليزي أو العربي يخفي الكلام ويرجعه.</p></div>
-    <div class="f"><div class="hd"><div class="fi"><svg class="ic"><use href="#w"/></svg></div><h3>من غير إنترنت</h3></div><p>٣٧٥ ترنيمة والكتاب المقدس جوه البرنامج، وبيتحدّث لوحده لما يلاقي نت.</p></div>
+  <h2>الاستخدام</h2>
+  <p class="lead">كل حاجة من الكيبورد.</p>
+  <div class="rows">
+    <div class="row1"><h3>الترنيمة بالرقم</h3><p><kbd>182</kbd> <kbd>Enter</kbd>، وبعدها رقم العدد: <kbd>2</kbd> <kbd>Enter</kbd>. أو الاتنين مرة واحدة: <kbd><bdi dir="ltr">182 2</bdi></kbd> <kbd>Enter</kbd>. ترنيمة تانية؟ اكتب رقمها على طول، ولو رقمها صغير دوس <kbd>Esc</kbd> الأول.</p></div>
+    <div class="row1"><h3>بأي كلمة</h3><p>اكتب أي جزء من الترنيمة، حتى لو فيه غلطة، أو الكيبورد فضل إنجليزي. انزل بالأسهم ودوس <kbd>Enter</kbd>.</p></div>
+    <div class="row1"><h3>الكتاب المقدس</h3><p>ترجمة فان دايك بالتشكيل. <kbd><bdi>يو ٣ ١٦</bdi></kbd> <kbd>Enter</kbd>، وبعدها رقم الآية بس لأي آية في نفس الإصحاح.</p></div>
+    <div class="row1"><h3>المعروض والتالي</h3><p>قدامك اللي على الشاشة واللي بعده بنفس شكل البروجكتور. الأسهم <kbd>←</kbd> <kbd>→</kbd> بتقلّب.</p></div>
+    <div class="row1"><h3>إخفاء الشاشة</h3><p>حرف <kbd>B</kbd>، إنجليزي أو عربي، يخفي الكلام ويرجّعه.</p></div>
+    <div class="row1"><h3>من غير إنترنت</h3><p>٣٧٥ ترنيمة والكتاب المقدس كله جوه البرنامج. ولما يلاقي إنترنت بيتحدّث لوحده.</p></div>
   </div>
 </div></section>
 
-<section id="screens"><div class="w">
-  <h2>صور من البرنامج</h2>
+<section><div class="w">
   <div class="shots">
     <figure class="shot"><img src="img/shot-hymns.webp" alt="الترانيم" loading="lazy"><figcaption>الترانيم</figcaption></figure>
     <figure class="shot"><img src="img/shot-bible.webp" alt="الكتاب المقدس" loading="lazy"><figcaption>الكتاب المقدس</figcaption></figure>
   </div>
 </div></section>
 
-<section id="install"><div class="w">
-  <h2>التسطيب خطوة بخطوة</h2>
+<section id="install" class="alt"><div class="w">
+  <h2>التسطيب</h2>
+  <p class="lead">مرة واحدة، وبعد كده بيتحدّث لوحده.</p>
   <div class="inst">
     <div><span><b>نزّل البرنامج</b>نسخة <bdi>Windows 10 / 11</bdi>، أو <bdi>7 / 8</bdi> للكمبيوتر القديم.</span></div>
     <div><span><b>شغّل الملف</b>بيتسطّب لوحده ويعمل أيقونة على سطح المكتب.</span></div>
-    <div><span><b>وصّل البروجكتور</b>واعمل <bdi>Extend</bdi> (ويندوز + <bdi>P</bdi>) وشاشة العرض بتفتح عليه لوحدها.</span></div>
+    <div><span><b>وصّل البروجكتور</b>واعمل <bdi>Extend</bdi> (زرار الويندوز + <bdi>P</bdi>)، وشاشة العرض بتفتح عليه لوحدها.</span></div>
   </div>
   <div class="g">
     <div class="gs">
@@ -222,7 +191,8 @@ footer{border-top:1px solid var(--line);padding:18px 0;color:var(--mut);font-siz
 </div></section>
 
 <section class="final"><div class="w">
-  <a class="btn p dlbtn" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest"><svg class="ic"><use href="#idl"/></svg>تحميل ترنيمات روحية</a>
+  <h2>ترنيمات روحية</h2>
+  <a class="btn dlbtn" href="https://github.com/tarnematrohiya/tarnemat-rohiya/releases/latest">تحميل</a>
 </div></section>
 
 <footer><div class="w">ترنيمات روحية · لخدمة الكنيسة</div></footer>
@@ -244,7 +214,7 @@ fetch('https://api.github.com/repos/' + REPO + '/releases/latest').then(r => r.j
   const a = A.find(x => /^Tarnemat-Rohiya-Setup-[\d.]+\.exe$/.test(x.name)), b = A.find(x => /Win7-Setup-[\d.]+\.exe$/.test(x.name));
   if (a) document.querySelectorAll('.dlbtn:not(#dl7)').forEach(x => x.href = a.browser_download_url);
   if (b) document.getElementById('dl7').href = b.browser_download_url; else document.getElementById('dl7').style.display = 'none';
-  if (r.tag_name) document.getElementById('ver').innerHTML = 'النسخة <bdi dir="ltr">' + r.tag_name.replace(/^v/, '') + '</bdi> · بيشتغل من غير إنترنت · بيتحدّث لوحده';
+  if (r.tag_name) document.getElementById('ver').innerHTML = 'النسخة <bdi dir="ltr">' + r.tag_name.replace(/^v/, '') + '</bdi>';
 }).catch(() => {});
 
 // ---- before the first download: name + church go to the service's Google Form (once per browser) ----
