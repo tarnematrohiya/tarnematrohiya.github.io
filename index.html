@@ -53,8 +53,10 @@ nav a.l:hover{opacity:1;text-decoration:none}
 .demo{margin:56px auto 0;max-width:980px}
 #wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#16171a;box-shadow:0 30px 80px #0009,0 0 0 1px #ffffff14}
 #wrap video{display:block;width:100%;height:100%}
-.cap{min-height:58px;margin-top:16px;font-size:19px;font-weight:700;text-align:center}
-.cap small{display:block;color:var(--mut);font-size:15px;font-weight:500}
+.cap{position:absolute;left:50%;bottom:4.5%;transform:translateX(-50%);max-width:86%;background:rgba(12,22,50,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid #ffffff24;border-radius:14px;padding:10px 24px;text-align:center;font-size:clamp(14px,2.1vw,21px);font-weight:800;line-height:1.45;color:#fff;box-shadow:0 10px 30px #0006;transition:opacity .25s;white-space:nowrap}
+.cap small{display:block;color:#c9d3e6;font-size:.72em;font-weight:600}
+.cap.hide{opacity:0}
+@media (max-width:600px){.cap{padding:5px 12px;border-radius:9px;font-size:12px;bottom:3%}.cap small{font-size:.8em}}
 
 section{padding:96px 0 0}
 .alt{background:linear-gradient(180deg,#0f1a38,#0c1530);padding:96px 0;margin-top:96px}
@@ -140,8 +142,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mut);font-siz
   <div class="note">Windows ممكن يقولك إن البرنامج "مش آمن" أول مرة — ده طبيعي مع أي برنامج جديد. <a href="#install">إزاي تسطّبه</a></div>
 
   <div class="demo">
-    <div id="wrap"><video id="vid" src="img/demo.mp4?v=3" poster="img/demo-poster.webp?v=3" autoplay muted loop playsinline preload="auto"></video></div>
-    <div class="cap" id="cap"></div>
+    <div id="wrap"><video id="vid" src="img/demo.mp4?v=4" poster="img/demo-poster.webp?v=4" autoplay muted loop playsinline preload="auto"></video><div class="cap" id="cap"></div></div>
   </div>
 </div></header>
 
@@ -240,12 +241,13 @@ document.getElementById('regf').addEventListener('submit', async e => {
 });
 
 // ---- the demo video (recorded from the real app): captions follow the video ----
-const CAPS = [[0.5, "ترنيمة بالرقم", "اكتب رقم الترنيمة ودوس Enter"], [4.22, "وبعدها رقم العدد بس", "طول ما الترنيمة مفتوحة: 2 Enter = العدد التاني"], [7.750000000000001, "قلّب بالأسهم", "← الشريحة الجاية"], [9.79, "أو دوّر بأي كلمة", "حتى لو فيها غلطة — انزل بالأسهم و Enter"], [16.71, "الكتاب المقدس باختصار الشاهد", "يو ٣ ١٦ + Enter — فان دايك بالتشكيل"], [22.24, "وبعدها رقم الآية بس", "17 Enter = الآية اللي بعدها في نفس الإصحاح"], [25.65, "إخفاء الشاشة", "حرف B — إنجليزي أو عربي"]];
+const CAPS = [[1.0, "ترنيمة بالرقم", "اكتب رقم الترنيمة ودوس Enter"], [4.02, "وبعدها رقم العدد بس", "2 + Enter = العدد التاني"], [6.66, "قلّب بالأسهم", "← الشريحة اللي بعدها"], [9.86, "أو دوّر بأي كلمة", "حتى لو فيها غلطة — انزل بالأسهم ودوس Enter"], [16.14, "ولو الكيبورد فضل إنجليزي", "اكتب عادي — البرنامج بيفهم"], [23.02, "الكتاب المقدس باختصار الشاهد", "يو ٣ ١٦ + Enter — فان دايك بالتشكيل"], [27.4, "وبعدها رقم الآية بس", "17 + Enter = الآية اللي بعدها"], [30.38, "إخفاء الشاشة", "حرف B — إنجليزي أو عربي"]];
 const vid = document.getElementById('vid'), capEl = document.getElementById('cap');
 let lastCap = -1;
 function showCap() {
   const t = vid.currentTime; let i = 0;
   for (let k = 0; k < CAPS.length; k++) if (t >= CAPS[k][0]) i = k;
+  capEl.classList.toggle('hide', t < CAPS[0][0]);
   if (i !== lastCap) { lastCap = i; capEl.innerHTML = CAPS[i][1] + '<small>' + CAPS[i][2] + '</small>'; }
 }
 vid.addEventListener('timeupdate', showCap); showCap();
