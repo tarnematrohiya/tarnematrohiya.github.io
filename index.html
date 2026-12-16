@@ -142,7 +142,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mut);font-siz
   <div class="note">Windows ممكن يقولك إن البرنامج "مش آمن" أول مرة — ده طبيعي مع أي برنامج جديد. <a href="#install">إزاي تسطّبه</a></div>
 
   <div class="demo">
-    <div id="wrap"><video id="vid" src="img/demo.mp4?v=4" poster="img/demo-poster.webp?v=4" autoplay muted loop playsinline preload="auto"></video><div class="cap" id="cap"></div></div>
+    <div id="wrap"><video id="vid" src="img/demo.mp4?v=5" poster="img/demo-poster.webp?v=4" autoplay muted loop playsinline preload="auto"></video><div class="cap" id="cap"></div></div>
   </div>
 </div></header>
 
@@ -241,7 +241,7 @@ document.getElementById('regf').addEventListener('submit', async e => {
 });
 
 // ---- the demo video (recorded from the real app): captions follow the video ----
-const CAPS = [[1.0, "ترنيمة بالرقم", "اكتب رقم الترنيمة ودوس Enter"], [4.02, "وبعدها رقم العدد بس", "2 + Enter = العدد التاني"], [6.66, "قلّب بالأسهم", "← الشريحة اللي بعدها"], [9.86, "أو دوّر بأي كلمة", "حتى لو فيها غلطة — انزل بالأسهم ودوس Enter"], [16.14, "ولو الكيبورد فضل إنجليزي", "اكتب عادي — البرنامج بيفهم"], [23.02, "الكتاب المقدس باختصار الشاهد", "يو ٣ ١٦ + Enter — فان دايك بالتشكيل"], [27.4, "وبعدها رقم الآية بس", "17 + Enter = الآية اللي بعدها"], [30.38, "إخفاء الشاشة", "حرف B — إنجليزي أو عربي"]];
+const CAPS = [[1.0, "ترنيمة بالرقم", "اكتب رقم الترنيمة ودوس Enter"], [4.08, "وبعدها رقم العدد بس", "2 + Enter = العدد التاني"], [6.74, "قلّب بالأسهم", "← الشريحة اللي بعدها"], [9.94, "أو دوّر بأي كلمة", "حتى لو فيها غلطة — انزل بالأسهم ودوس Enter"], [16.46, "ولو الكيبورد فضل إنجليزي", "اكتب عادي — البرنامج بيفهم"], [23.58, "الكتاب المقدس باختصار الشاهد", "يو ٣ ١٦ + Enter — فان دايك بالتشكيل"], [28.1, "وبعدها رقم الآية بس", "17 + Enter = الآية اللي بعدها"], [31.12, "إخفاء الشاشة", "حرف B — إنجليزي أو عربي"]];
 const vid = document.getElementById('vid'), capEl = document.getElementById('cap');
 let lastCap = -1;
 function showCap() {
